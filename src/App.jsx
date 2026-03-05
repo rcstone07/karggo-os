@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { LayoutDashboard, Radio, ShieldCheck, Navigation, Activity, Truck, FileText } from 'lucide-react';
+import { LayoutDashboard, Radio, ShieldCheck, Navigation, Activity, FileText } from 'lucide-react';
 import TheHub from './components/TheHub';
 import AdminPanel from './components/AdminPanel';
 import CustomerTracker from './components/CustomerTracker';
@@ -12,7 +12,7 @@ const styles = {
   logoIcon: { background: '#39ff14', color: '#000', width: '35px', height: '35px', borderRadius: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '900', marginBottom: '10px' },
   logoText: { fontWeight: '900', letterSpacing: '4px' },
   navGroup: { flex: 1, display: 'flex', flexDirection: 'column', gap: '5px' },
-  navButton: { display: 'flex', alignItems: 'center', gap: '15px', padding: '15px', background: 'none', border: 'none', cursor: 'pointer', fontWeight: 'bold', color: '#444' },
+  navButton: { display: 'flex', alignItems: 'center', gap: '15px', padding: '15px', background: 'none', border: 'none', cursor: 'pointer', fontWeight: 'bold', color: '#444', textAlign: 'left' },
   navLabel: { fontSize: '11px', letterSpacing: '2px' },
   simBtn: { background: 'rgba(57, 255, 20, 0.1)', border: '1px solid #39ff14', color: '#39ff14', padding: '10px', width: '100%', cursor: 'pointer', borderRadius: '8px', fontWeight: 'bold', marginTop: 'auto' },
   viewport: { flex: 1, overflowY: 'auto', padding: '50px' }
@@ -45,7 +45,7 @@ const App = () => {
             <FileText size={18} /> <span style={styles.navLabel}>AUDIT_LOG</span>
           </button>
         </div>
-        <button onClick={() => console.log("SIMULATING_SYSTEM_LOAD...")} style={styles.simBtn}>
+        <button style={styles.simBtn}>
             <Activity size={14} /> SYSTEM_STATUS
         </button>
       </nav>
